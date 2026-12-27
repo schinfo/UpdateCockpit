@@ -176,7 +176,7 @@ Android may show a Play Protect warning because the app does not come from the P
 | Service | Purpose |
 |---|---|
 | `vas.samsungapps.com` (Samsung) | Is there an update for a Samsung app? |
-| `fota-cloud-dn.ospserver.net` (Samsung) | Latest firmware for model and region, plus the same model in other regions (Samsung devices only, at most every 6 hours) |
+| `fota-cloud-dn.ospserver.net` (Samsung) | Latest firmware for model and region, plus the same model in other regions (Samsung devices only; own region at most hourly, other regions every 6 hours, immediately on “Recheck”) |
 | `galaxystore.samsung.com/api/detail/…` (Samsung) | Galaxy Store version for apps from other vendors |
 | `f-droid.org/api/v1/packages/…` | Latest version of an F-Droid app |
 | `f-droid.org/repo/entry.json` | Is there a new package list? |
