@@ -167,7 +167,7 @@ Only some of the indicators are based on age. Where there is a source with real 
 
 Android may show a Play Protect warning because the app does not come from the Play Store.
 
-**Self-update:** The app checks GitHub for a newer version when it opens and whenever you return to it, at most every 30 minutes, immediately when you tap ⟳. If there is one, a notice with **Update** and **Later** appears at the top. “Later” hides exactly this version; only the next one will be shown again. The first time, Android asks whether the app may install other apps.
+**Self-update:** The app checks GitHub for a newer version when it opens and whenever you return to it, at most every 30 minutes, immediately when you tap ⟳. If there is one, a notice with **Update** and **Later** appears at the top. “Later” hides exactly this version; only the next one will be shown again. The first time, Android asks whether the app may install other apps. Since 1.35.0 it downloads a separate file for this (`UpdateCockpit-<Build>.update`, same content as the APK), so GitHub counts only new downloads for the APK. No device identifier is collected.
 
 **Receive test versions:** In the ⋮ menu you can switch whether the app also offers test versions (pre-releases from test branches) or only regular versions. Without a setting: if a test version is currently installed, the switch is on, otherwise off.
 
