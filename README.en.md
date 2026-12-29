@@ -166,7 +166,11 @@ Only some of the indicators are based on age. Where there is a source with real 
 1. Under [Releases](https://github.com/schinfo/UpdateCockpit/releases) download the latest **UpdateCockpit-<build>.apk** (up to 1.31.0 it was called `SystemUpdate-<build>.apk`, up to 1.29 `SystemUpdate.apk`). Installations up to 1.31.0 no longer find new versions by themselves: install the APK there once by hand.
 2. Open the file, allow “Install from this source”, **Install**.
 
-Android may show a Play Protect warning because the app does not come from the Play Store.
+**Google Play Protect warning:** A warning may appear during installation. For Update-Cockpit it is only a notice and does not mean that anything harmful was found.
+
+- **Why it appears:** Play Protect also checks apps that do not come from the Play Store. Update-Cockpit is only available on GitHub and is not widely used, so Google hardly knows the app and warns as a precaution.
+- **What to do:** If the file comes from the [Releases page](https://github.com/schinfo/UpdateCockpit/releases) or from the self-update, you can ignore the warning and install anyway (depending on the Android version, tap “More details” first).
+- **Important:** This applies only to Update-Cockpit from this source. Keep Play Protect switched on and take warnings about other apps seriously.
 
 **Self-update:** The app checks GitHub for a newer version when it opens and whenever you return to it, at most every 30 minutes, immediately when you tap ⟳. If there is one, a notice with **Update** and **Later** appears at the top. “Later” hides exactly this version; only the next one will be shown again. The first time, Android asks whether the app may install other apps. Since 1.35.0 it downloads a separate file for this (`UpdateCockpit-<Build>.update`, same content as the APK), so GitHub counts only new downloads for the APK. No device identifier is collected.
 
