@@ -80,6 +80,7 @@ Goal of the interface: **everything on one page, without scrolling**. The app bu
 - **⟳ at the top right:** recheck all indicators and look for a new version of Update-Cockpit.
 - **⋮ at the top right (menu):** Device information, Share device info, Recheck all indicators, check for a new version of Update-Cockpit, Galaxy Store: set how to open updates, **Receive test versions** (switch), **Help** (opens this guide on GitHub in the browser), Note, **switch language** (German ↔ English), copyright (opens www.schinfo.de).
 - The indicators are checked automatically at start, then at most every 15 minutes. After a visit to the Galaxy Store or Droid-ify they are rechecked immediately on return.
+- **During a check**, all six indicators on the tiles are grey (“Checking …”). The colour only returns with the finished result. The Play system update has no online query; its status is re-read from the device.
 
 ## Installing Droid-ify
 
