@@ -49,7 +49,7 @@ Entwickelt und angepasst für das **Samsung Galaxy S24 FE** (Hochformat) und das
 
 **Feste Anordnung:** Die Kacheln stehen immer an denselben Plätzen (Handy: 4 Reihen × 2, Tablet: 2 Reihen × 4): System-Update, Play-Systemupdate, Play Store, Play-Dienste, WebView, Galaxy Store, Droid-ify, Geräteinfos. Fehlt Droid-ify, bleibt seine Kachel stehen und zeigt „Nicht installiert“ mit „Installieren ›“. Ein Tipp lädt es direkt herunter. Ist statt Droid-ify die App F-Droid installiert, steht F-Droid auf diesem Platz. Fehlt der Galaxy Store (Geräte, die nicht von Samsung sind), bleibt sein Platz leer. Die Geräteinfos stehen dadurch immer unten rechts.
 
-Jede Kachel ist gleich aufgebaut: Symbol, Name, Version, eine kurze Beschreibung und unten eine Leiste (Ampel oder Hinweis). Antippen einer farbigen Leiste zeigt Einzelheiten (bei System-Update und Play-Systemupdate seit 1.34.0). Auf jeder Kachel einer App gibt es oben rechts den Knopf **„App Info“**. Er öffnet die App-Info-Seite in den Android-Einstellungen (Speicher, Berechtigungen, Updates deinstallieren …).
+Jede Kachel ist gleich aufgebaut: Symbol, Name, Version, eine kurze Beschreibung und unten eine Leiste (Ampel oder Hinweis). Antippen einer farbigen Leiste zeigt Einzelheiten (bei System-Update und Play-Systemupdate seit 1.34.0). Beim Play-Systemupdate stehen dort seit 1.37.0 auch die neuesten Versionen von Play-Diensten, Play Store und WebView laut Google mit Datum und der installierten Version. **Neuigkeiten** öffnet Googles Versionshinweise im Browser. Für das Play-Systemupdate selbst nennt Google dort keinen Stand. Auf jeder Kachel einer App gibt es oben rechts den Knopf **„App Info“**. Er öffnet die App-Info-Seite in den Android-Einstellungen (Speicher, Berechtigungen, Updates deinstallieren …).
 
 ## Geräte und Bildschirmanpassung
 
@@ -189,7 +189,7 @@ Nur ein Teil der Ampeln beruht auf dem Alter. Wo es eine Quelle mit echten Versi
 | `f-droid.org/repo/<Paket>_<Version>.apk` | Signatur einer neueren Version (nur ein kleiner Teil der Datei) |
 | `f-droid.org/repo/…` / `github.com/Droid-ify/client` | Droid-ify herunterladen, wenn es fehlt |
 | `izzy.zw.is`, `apt.izzysoft.de`, `packages.codeberg.org`, `izzy.binsky.dev`, `izzy.katastima.org`, `undernet.uy` | IzzyOnDroid und Spiegel: Datum der Paketliste (höchstens alle 2 Stunden), die Liste selbst nur vom Server mit dem neuesten Stand |
-| `support.google.com` (Versionshinweise) | Veröffentlichte Versionen der Play-Dienste und der WebView |
+| `support.google.com` (Versionshinweise) | Veröffentlichte Versionen der Play-Dienste, des Play Stores und der WebView |
 | `versionhistory.googleapis.com` | Veröffentlichte und ausgelieferte Chrome-/WebView-Versionen |
 | `api.github.com` / `github.com` | Neue Version dieser App (Selbst-Update) |
 | `security.samsungmobile.com` (Samsung) | Offizieller Update-Rhythmus des Geräts (nur Samsung-Geräte, höchstens wöchentlich) |
@@ -210,6 +210,7 @@ Es werden keine persönlichen Daten gesendet, nur Paketnamen, Versionsnummern, G
 
 | Version | Datum | Änderungen |
 |---|---|---|
+| 1.37.0 *(Build 143)* | 29.12.2026 | Fenster Play-Systemupdate (Antippen der Ampel): zeigt zusätzlich die neuesten Versionen von Play-Diensten, Play Store und WebView laut Google, mit Datum und installierter Version. Der neue Knopf „Neuigkeiten“ öffnet Googles Versionshinweise. Testversion Build 142 von Helmut getestet und freigegeben |
 | 1.36.1 *(Build 141)* | 29.12.2026 | Anzeige: Während der Prüfung sind alle sechs Ampeln auf den Kacheln grau („Prüfe …“), die Farbe kommt erst mit dem fertigen Ergebnis zurück. Vorher blieb der alte Stand farbig stehen, und der Zusatz „· prüfe …“ wurde auf dem Smartphone abgeschnitten. Testversion Build 140 von Helmut getestet und freigegeben |
 | 1.36.0 *(Build 139)* | 28.12.2026 | IzzyOnDroid: Die App fragt jetzt alle sechs Server nach dem Stand ihrer Paketliste und lädt die neueste. Neu dabei: `packages.codeberg.org`, `izzy.katastima.org` und `undernet.uy`. Fällt ein Server aus, springt ein anderer ein. Ein Tipp auf „Quellen geprüft“ zeigt den Stand jedes Servers. Anlass: `apt.izzysoft.de` fällt öfter aus, `izzy.zw.is` war am 28.12.2026 gut einen Tag älter als die Liste in Droid-ify. Testversion Build 138 auf dem Galaxy Tab S10 FE installiert, läuft. Die Anzeige der sechs Server ist noch nicht einzeln geprüft, die Play-Protect-Warnung auch nicht |
 | 1.35.2 *(Build 137)* | 28.12.2026 | Korrektur: Die Droid-ify-Ampel liest jetzt auch die Änderungen aus der Paketliste von f-droid.org, wie Droid-ify. Vorher fragte sie nur die Paket-Schnittstelle, die neue Versionen später kennt. Anlass: Droid-ify zeigte auf Galaxy S24 FE und Tablet Updates für Activity Trace 0.12.0 und Haven 6.0.46, die Ampel „Alle aktuell“. Getestet auf Galaxy S24 FE und Galaxy Tab S10 FE (Testversion Build 136): beide Updates werden gemeldet. Die Play-Protect-Warnung wurde nicht geprüft |

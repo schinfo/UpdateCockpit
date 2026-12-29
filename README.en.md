@@ -49,7 +49,7 @@ Developed and tuned for the **Samsung Galaxy S24 FE** (portrait) and the **Samsu
 
 **Fixed layout:** The tiles are always in the same places (phone: 4 rows × 2, tablet: 2 rows × 4): System update, Play system update, Play Store, Play services, WebView, Galaxy Store, Droid-ify, Device info. If Droid-ify is missing, its tile stays and shows “Not installed” with “Install ›”. One tap downloads it directly. If F-Droid is installed instead of Droid-ify, F-Droid takes this place. If the Galaxy Store is missing (non-Samsung devices), its place stays empty. Device info is therefore always at the bottom right.
 
-Every tile has the same structure: icon, name, version, a short description and a bar at the bottom (indicator or hint). Tapping a colored bar shows details (for System update and Play system update since 1.34.0). Every app tile has an **“App Info”** button at the top right. It opens the app info page in the Android settings (storage, permissions, uninstall updates …).
+Every tile has the same structure: icon, name, version, a short description and a bar at the bottom (indicator or hint). Tapping a colored bar shows details (for System update and Play system update since 1.34.0). For the Play system update, since 1.37.0 it also lists the latest versions of Play services, Play Store and WebView according to Google, with date and installed version. **What's new** opens Google's release notes in the browser. Google gives no date there for the Play system update itself. Every app tile has an **“App Info”** button at the top right. It opens the app info page in the Android settings (storage, permissions, uninstall updates …).
 
 ## Devices and screen adaptation
 
@@ -189,7 +189,7 @@ Only some of the indicators are based on age. Where there is a source with real 
 | `f-droid.org/repo/<package>_<version>.apk` | Signature of a newer version (only a small part of the file) |
 | `f-droid.org/repo/…` / `github.com/Droid-ify/client` | Download Droid-ify if it is missing |
 | `izzy.zw.is`, `apt.izzysoft.de`, `packages.codeberg.org`, `izzy.binsky.dev`, `izzy.katastima.org`, `undernet.uy` | IzzyOnDroid and mirrors: date of the package list (at most every 2 hours), the list itself only from the server with the most recent version |
-| `support.google.com` (release notes) | Released versions of Play services and WebView |
+| `support.google.com` (release notes) | Released versions of Play services, Play Store and WebView |
 | `versionhistory.googleapis.com` | Released and rolled-out Chrome/WebView versions |
 | `api.github.com` / `github.com` | New version of this app (self-update) |
 | `security.samsungmobile.com` (Samsung) | Official update cycle of the device (Samsung devices only, at most weekly) |
